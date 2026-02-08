@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DevOps 助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- 側邊欄 -->
+        <aside class="sidebar">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+                <span>AI DevOps</span>
+            </div>
+            <div class="tools-section">
+                <h3>可用工具</h3>
+                <ul class="tools-list" id="toolsList">
+                    <li>載入中...</li>
+                </ul>
+            </div>
+            <div class="status-section">
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">連線中...</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 主內容區 -->
+        <main class="main-content">
+            <header class="header">
+                <h1>Azure DevOps 智慧助手</h1>
+                <p>使用自然語言查詢和操作您的 Azure DevOps 資源</p>
+            </header>
+
+            <!-- 對話區域 -->
+            <div class="chat-container" id="chatContainer">
+                <div class="messages" id="messages">
+                    <div class="message assistant">
+                        <div class="message-avatar">🤖</div>
+                        <div class="message-content">
+                            <p>您好！我是 Azure DevOps 智慧助手。</p>
+                            <p>我可以幫您：</p>
+                            <ul>
+                                <li>列出專案和儲存庫</li>
+                                <li>查看 Pull Requests</li>
+                                <li>查詢工作項目</li>
+                                <li>檢視建置狀態</li>
+                                <li>搜尋程式碼</li>
+                            </ul>
+                            <p>請問您想查詢什麼？</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 輸入區域 -->
+            <div class="input-container">
+                <form id="chatForm" class="chat-form">
+                    <div class="input-wrapper">
+                        <textarea
+                            id="userInput"
+                            placeholder="輸入您的問題，例如：列出所有專案..."
+                            rows="1"
+                            autofocus
+                        ></textarea>
+                        <button type="submit" id="sendButton">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13"/>
+                                <polygon points="22,2 15,22 11,13 2,9"/>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
